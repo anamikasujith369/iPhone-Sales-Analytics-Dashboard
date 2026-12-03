@@ -4,13 +4,13 @@ An interactive and visually designed **Power BI dashboard** developed to analyze
 
 This project explores sales performance, revenue trends, product preferences, customer distribution, and payment behavior across different markets. The dashboard uses a modern dark-themed design to present key business metrics in a clear and engaging way.
 
-## 📊 Project Overview
+## Project Overview
 
 The iPhone Sales Analytics Dashboard provides a consolidated view of sales performance across different iPhone models, storage capacities, colors, countries, and payment methods.
 
 The main objective is to understand how products perform, identify customer preferences, compare market performance, and communicate useful insights through interactive visualizations.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Analyze overall iPhone sales and revenue performance.
 - Identify the best-performing iPhone models.
@@ -20,7 +20,7 @@ The main objective is to understand how products perform, identify customer pref
 - Track sales trends over time.
 - Present key performance indicators through an interactive dashboard.
 
-## 🗂️ Dataset Information
+## Dataset Information
 
 **Dataset:** iPhone Sales Analytics Dataset  
 **Source:** [Kaggle – iPhone Sales Analytics Dataset](https://www.kaggle.com/datasets/jawadaahmed/iphone-sales-analytics-dataset)
@@ -44,14 +44,14 @@ The dataset contains 100 sales records and 10 columns.
 
 **iPhone models covered:** iPhone 12, iPhone 13, iPhone 14, iPhone 14 Pro, iPhone 15, and iPhone 15 Pro Max.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - **Microsoft Power BI Desktop** – Dashboard development and visualization.
 - **Power Query** – Data cleaning and transformation.
 - **DAX (Data Analysis Expressions)** – Calculated measures and business metrics.
 - **CSV** – Source dataset.
 
-## 🧹 Data Cleaning & Preparation
+## Data Cleaning & Preparation
 
 The dataset was prepared using Power Query before dashboard development.
 
@@ -65,7 +65,7 @@ Key preparation steps included:
 
 The final dataset contained 100 records, with no missing values or data errors identified during the quality check.
 
-## 📈 Key Performance Indicators (KPIs)
+## Key Performance Indicators (KPIs)
 
 The dashboard includes the following key metrics:
 
@@ -76,10 +76,8 @@ The dashboard includes the following key metrics:
 | Total Orders | Number of unique orders |
 | Units Sold | Total quantity of iPhones sold |
 | Average Price | Average unit price of products |
-| Average Order Value | Average revenue per order |
-| Sales per Unit | Average revenue generated per unit sold |
 
-## 📊 Dashboard Features
+## Dashboard Features
 
 ### 1. Sales Overview
 
@@ -87,22 +85,19 @@ The Sales Overview page provides a high-level view of business performance throu
 
 - KPI cards for key sales metrics.
 - Revenue trend analysis.
-- iPhone model performance comparison.
 - Global sales performance by country.
 - Payment method distribution.
-- Storage preference analysis.
-- Color preference analysis.
 - Interactive slicers for filtering the report.
 
 ### 2. Product Intelligence
 
 The Product Intelligence page focuses on product-level analysis, including:
 
-- Sales performance across iPhone models.
-- Comparison of product categories.
+- iPhone model performance comparison.
 - Storage preference analysis.
 - Color preference analysis.
 - Product performance across different markets.
+
 
 ## 🧮 DAX Measures
 
@@ -146,27 +141,7 @@ Total Customers =
 DISTINCTCOUNT(iPhoneSales[Customer_Name])
 ```
 
-**6. Average Order Value**
-
-```dax
-Average Order Value =
-DIVIDE(
-    [Total Sales],
-    [Total Orders]
-)
-```
-
-**7. Sales per Unit**
-
-```dax
-Sales per Unit =
-DIVIDE(
-    [Total Sales],
-    [Units Sold]
-)
-```
-
-## 🎨 Dashboard Design
+## Dashboard Design
 
 The dashboard follows a modern, dark-themed visual approach inspired by Apple's clean and minimal design language.
 
@@ -179,7 +154,7 @@ Design elements include:
 - Conditional formatting to highlight maximum-performing categories.
 - Carefully arranged charts and slicers for easier navigation.
 
-## 💡 Business Questions Explored
+## Business Questions Explored
 
 This dashboard helps explore questions such as:
 
@@ -191,7 +166,7 @@ This dashboard helps explore questions such as:
 6. Which iPhone colors are most popular?
 7. How does sales performance change over time?
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 iPhone-Sales-Analytics-Dashboard/
@@ -209,15 +184,7 @@ iPhone-Sales-Analytics-Dashboard/
     └── product_intelligence.png
 ```
 
-## 🚀 How to Use This Project
-
-1. Download or clone this repository.
-2. Install Microsoft Power BI Desktop.
-3. Open the `.pbix` file.
-4. If necessary, update the dataset source path in Power Query.
-5. Refresh the data to explore the dashboard.
-
-## 📌 Key Learnings
+## Key Learnings
 
 Through this project, I gained practical experience in:
 
@@ -229,7 +196,7 @@ Through this project, I gained practical experience in:
 - Presenting data through a consistent visual design.
 - Translating raw sales data into meaningful business insights.
 
-## 👩‍💻 Author
+## Author
 
 **Anamika Sujith**
 
@@ -238,5 +205,3 @@ MSc Data Science Student | Aspiring Data Analyst
 Interested in data analytics, business intelligence, data visualization, and transforming data into actionable insights.
 
 ---
-
-⭐ If you find this project interesting, feel free to explore the repository!
